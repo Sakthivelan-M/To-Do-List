@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+body {
+    background: linear-gradient(
+        135deg,
+        #A18CD1,
+        #FBC2EB
+    );
+    min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    color: #315BFF;
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    text-shadow: 2px 3px 5px rgba(49, 91, 255, 0.2);
+    position: relative;
+    padding-bottom: 12px;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 50%;
+    margin: 0 auto;
+    padding: 15px;
+
+    background-color: #30282C;
+    border: 1px solid #315BFF;
+    border-radius: 5px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.task-heading {
+    width: 80%;
+    color: #1D3FD1;
+    margin: 25px auto 15px;
+    text-align: left;
+    padding-left: 200px;
+}
+
+#taskList {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    list-style: none;
+    padding: 0;
+}
+
+#taskList li {
+    margin: 10px 0;
+}
+
+#taskInput {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border-radius: 6px;
+    border: 2px solid #315BFF;
+    outline: none;
+    font-size: 15px;
+}
+
+#addBtn {
+    padding: 12px 20px;
+    background-color: #315BFF;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#addBtn:hover {
+    background-color: #1D3FD1;
+}
+
+#taskList {
+    width: 80%;
+    margin: 15px auto;
+    list-style: none;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: fit-content;
+    max-width: 100%;
+
+    margin: 10px 0;
+    padding: 12px 18px;
+
+    background-color: #30282C;
+    color: white;
+    border: 1px solid #315BFF;
+    border-radius: 8px;
+
+    overflow-wrap: anywhere;
+}
+
+#taskList li button {
+    background: transparent;
+    border: none;
+    color: #ff4d4d;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+#taskList li button:hover {
+    color: #ff0000;
+    transform: scale(1.15);
+}
+
+#taskList input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #315BFF;
+    cursor: pointer;
+}
+
+#taskList li:hover {
+    background-color: #3D3238;
+    border-color: #60A5FA;
+    transition: 0.3s;
+}
+
+#taskList li {
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 450px) {
+    .divbox {
+        width: 100%;
+    }
+}
