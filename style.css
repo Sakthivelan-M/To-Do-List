@@ -8,15 +8,18 @@ body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     min-height: 100vh;
     padding: 40px 20px;
-}
 
-body {
     background: linear-gradient(
         135deg,
         #A18CD1,
         #FBC2EB
     );
-    min-height: 100vh;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
 }
 
 h1 {
@@ -38,6 +41,7 @@ h1 {
     gap: 10px;
 
     width: 50%;
+    max-width: 520px;
     margin: 0 auto;
     padding: 15px;
 
@@ -48,27 +52,6 @@ h1 {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
-.task-heading {
-    width: 80%;
-    color: #1D3FD1;
-    margin: 25px auto 15px;
-    text-align: left;
-    padding-left: 200px;
-}
-
-#taskList {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    list-style: none;
-    padding: 0;
-}
-
-#taskList li {
-    margin: 10px 0;
-}
-
 #taskInput {
     flex: 1;
     min-width: 0;
@@ -77,6 +60,10 @@ h1 {
     border: 2px solid #315BFF;
     outline: none;
     font-size: 15px;
+}
+
+#taskInput:focus {
+    border-color: #60A5FA;
 }
 
 #addBtn {
@@ -93,10 +80,29 @@ h1 {
     background-color: #1D3FD1;
 }
 
+.tasks-container {
+    width: 50%;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.task-heading {
+    width: 100%;
+    color: #1D3FD1;
+    margin: 25px 0 15px;
+    text-align: left;
+    padding-left: 0;
+}
+
 #taskList {
-    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: 100%;
     margin: 15px auto;
     list-style: none;
+    padding: 0;
 }
 
 #taskList li {
@@ -116,6 +122,10 @@ h1 {
     border-radius: 8px;
 
     overflow-wrap: anywhere;
+
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
 }
 
 #taskList li button {
@@ -125,6 +135,7 @@ h1 {
     font-size: 20px;
     cursor: pointer;
     margin-left: 5px;
+    flex-shrink: 0;
 }
 
 #taskList li button:hover {
@@ -137,6 +148,7 @@ h1 {
     height: 18px;
     accent-color: #315BFF;
     cursor: pointer;
+    flex-shrink: 0;
 }
 
 #taskList li:hover {
@@ -145,14 +157,89 @@ h1 {
     transition: 0.3s;
 }
 
-#taskList li {
-    font-size: 16px;
-    font-weight: 500;
-    letter-spacing: 0.5px;
+@media (max-width: 768px) {
+
+    body {
+        padding: 30px 20px;
+    }
+
+    .input-box,
+    .tasks-container {
+        width: 75%;
+    }
+
 }
 
 @media (max-width: 450px) {
-    .divbox {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 27px;
+        letter-spacing: 1px;
+        margin-bottom: 30px;
+    }
+
+    .input-box {
+        width: 100%;
+        padding: 12px;
+        gap: 8px;
+    }
+
+    #taskInput {
+        width: 100%;
+        font-size: 14px;
+        padding: 11px;
+    }
+
+    #addBtn {
+        padding: 11px 17px;
+        font-size: 14px;
+    }
+
+    .tasks-container {
         width: 100%;
     }
+
+    .task-heading {
+        font-size: 21px;
+        margin: 25px 0 15px;
+        text-align: left;
+        padding-left: 0;
+    }
+
+    #taskList {
+        width: 100%;
+        align-items: flex-start;
+    }
+
+    #taskList li {
+        max-width: 100%;
+        font-size: 14px;
+        padding: 11px 13px;
+        gap: 9px;
+    }
+
+}
+
+@media (max-width: 350px) {
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .input-box {
+        padding: 9px;
+    }
+
+    #addBtn {
+        padding: 10px 12px;
+    }
+
+    .task-heading {
+        font-size: 19px;
+    }
+
 }
